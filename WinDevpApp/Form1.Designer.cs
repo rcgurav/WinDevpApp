@@ -38,6 +38,7 @@
             btnMinMax = new Button();
             btnEnum = new Button();
             button4 = new Button();
+            button5 = new Button();
             SuspendLayout();
             // 
             // button1
@@ -138,11 +139,21 @@
             button4.Text = "Test";
             button4.UseVisualStyleBackColor = true;
             // 
+            // button5
+            // 
+            button5.Location = new Point(234, 406);
+            button5.Name = "button5";
+            button5.Size = new Size(112, 34);
+            button5.TabIndex = 10;
+            button5.Text = "button5";
+            button5.UseVisualStyleBackColor = true;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1607, 567);
+            Controls.Add(button5);
             Controls.Add(button4);
             Controls.Add(btnEnum);
             Controls.Add(btnMinMax);
@@ -171,5 +182,6 @@
         private Button btnMinMax;
         private Button btnEnum;
         private Button button4;
+        private Button button5;
     }
 }
