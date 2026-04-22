@@ -37,6 +37,7 @@
             btnDuplicate = new Button();
             btnMinMax = new Button();
             btnEnum = new Button();
+            button4 = new Button();
             SuspendLayout();
             // 
             // button1
@@ -128,11 +129,21 @@
             btnEnum.UseVisualStyleBackColor = true;
             btnEnum.Click += btnEnum_Click;
             // 
+            // button4
+            // 
+            button4.Location = new Point(30, 417);
+            button4.Name = "button4";
+            button4.Size = new Size(112, 34);
+            button4.TabIndex = 9;
+            button4.Text = "Test";
+            button4.UseVisualStyleBackColor = true;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1607, 567);
+            Controls.Add(button4);
             Controls.Add(btnEnum);
             Controls.Add(btnMinMax);
             Controls.Add(btnDuplicate);
@@ -159,5 +170,6 @@
         private Button btnDuplicate;
         private Button btnMinMax;
         private Button btnEnum;
+        private Button button4;
     }
 }
